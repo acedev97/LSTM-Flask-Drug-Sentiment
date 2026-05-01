@@ -1,8 +1,4 @@
-![Alt Text](https://github.com/DheerajKumar97/Drug-review-sentiment-Analysis--Flask-Deployment-Heroku/blob/master/DRA%20Snapshots/drug%20review.jpg)
-
 # DRUG REVIEW SENTIMENT ANALYSIS
-
-![Alt Text](https://github.com/DheerajKumar97/Automated-ML-Application-for-EDA-Streamlit-Deployment--Heroku/blob/master/heroku-.png)
 
 # Original Non Compressed HDF5 Model File LINK
 ## Model file can't upload beacuse of larger in size so, if you want original file download from below Link
@@ -61,7 +57,7 @@ Heroku App : https://drugreviewsentimentanalysisrnn.herokuapp.com/
 
 ##  Details of Variables
 
-![Alt Text](https://github.com/DheerajKumar97/Drug-review-sentiment-Analysis--Flask-Deployment-Heroku/blob/master/DRA%20Snapshots/variable%20details.jpg)
+![Alt Text](https://github.com/acedev97/LSTM-Flask-Drug-Sentiment/blob/master/DRA%20Snapshots/variable%20details.jpg)
 
 # Technologies Used
 
@@ -72,22 +68,22 @@ Heroku App : https://drugreviewsentimentanalysisrnn.herokuapp.com/
 
 ## DEPLOYMENT OUTPUT
 
-![Alt Text](https://github.com/DheerajKumar97/Drug-review-sentiment-Analysis--Flask-Deployment-Heroku/blob/master/DRA%20Snapshots/Screenshot%20(117).png)
+![Alt Text](https://github.com/acedev97/LSTM-Flask-Drug-Sentiment/blob/master/DRA%20Snapshots/Screenshot%20(117).png)
 
 # License
 
 ![Alt Text](https://github.com/DheerajKumar97/Customer-Life-Time-Value-Prediction-Flask-Deployment--Heroku/blob/master/CLTP%20Analysis%20Output/MIT%20license.jpg)
 <br>
-CopyRight 2020 DHEERAJ KUMAR
+CopyRight 2020 Michael Jerry, Alex Hong
 
       https://opensource.org/licenses/MIT
 
 ## Sample EDA VISUALIZATIONS
 
-![Alt Text](https://github.com/DheerajKumar97/Drug-review-sentiment-Analysis--Flask-Deployment-Heroku/blob/master/DRA%20Snapshots/bar%201.jpg)
+![Alt Text](https://github.com/acedev97/LSTM-Flask-Drug-Sentiment/blob/master/DRA%20Snapshots/bar%201.jpg)
 
-![Alt Text](https://github.com/DheerajKumar97/Drug-review-sentiment-Analysis--Flask-Deployment-Heroku/blob/master/DRA%20Snapshots/bar%202.jpg)
+![Alt Text](https://github.com/acedev97/LSTM-Flask-Drug-Sentiment/blob/master/DRA%20Snapshots/bar%202.jpg)
 
-![Alt Text](https://github.com/DheerajKumar97/Drug-review-sentiment-Analysis--Flask-Deployment-Heroku/blob/master/DRA%20Snapshots/bar%203.jpg)
+![Alt Text](https://github.com/acedev97/LSTM-Flask-Drug-Sentiment/blob/master/DRA%20Snapshots/bar%203.jpg)
 
-![Alt Text](https://github.com/DheerajKumar97/Drug-review-sentiment-Analysis--Flask-Deployment-Heroku/blob/master/DRA%20Snapshots/bar%204.jpg)
+![Alt Text](https://github.com/acedev97/LSTM-Flask-Drug-Sentiment/blob/master/DRA%20Snapshots/bar%204.jpg)
